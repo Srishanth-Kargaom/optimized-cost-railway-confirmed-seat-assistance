@@ -136,7 +136,7 @@ if st.button("🔍 Find Optimised Routes"):
         results = sorted(results, key=lambda x: x["Distance (km)"])
 
         st.subheader("📊 Optimised Route Options")
-        st.table(results[:15])
+        st.table(results[:])
 
         st.caption(
             "Results are sorted by minimum travel distance (cost). "
